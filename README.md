@@ -1,23 +1,13 @@
-# Nova Retail -- Digital Marketing Analysis
+# Nova Retail – Digital Marketing Analysis
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}End-to-end data analytics project using Python, SQL
-concepts, and Power BI`</strong>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://img.shields.io/badge/Python-Data%20Cleaning-blue?logo=python" alt="Python">`{=html}
-`<img src="https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi" alt="Power BI">`{=html}
-`<img src="https://img.shields.io/badge/Pandas-Data%20Preparation-150458?logo=pandas" alt="Pandas">`{=html}
-`<img src="https://img.shields.io/badge/Git-GitHub-black?logo=git" alt="Git and GitHub">`{=html}
-```{=html}
-</p>
-```
+**End-to-end data analytics project using Python, SQL concepts, and Power BI**
+
+![Python](https://img.shields.io/badge/Python-Data%20Cleaning-blue?logo=python)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Preparation-150458?logo=pandas)
+![Git](https://img.shields.io/badge/Git-GitHub-black?logo=git)
+
+---
 
 ------------------------------------------------------------------------
 
