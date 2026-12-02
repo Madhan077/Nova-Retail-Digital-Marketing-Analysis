@@ -165,15 +165,9 @@ The Power BI report is organised into five pages:
                                       supporting figures
   -----------------------------------------------------------------------
 
-> **Dashboard preview:** Add your Power BI dashboard screenshots to a
-> folder such as `dashboard/screenshots/`, then replace the example path
-> below with the actual image filename.
+## 📸 Dashboard Preview
 
-```{=html}
-<!-- Example:
-![Executive Summary Dashboard](dashboard/screenshots/executive_summary.png)
--->
-```
+![Executive Summary Dashboard](dashboard/Screenshots/01_Executive_Summary.png)
 ## 📌 Key Metrics
 
 The report is designed to analyse metrics such as:
