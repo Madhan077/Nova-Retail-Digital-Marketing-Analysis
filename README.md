@@ -73,16 +73,16 @@ data-driven business decisions.
 ## 🔄 Project Workflow
 
 ``` mermaid
-flowchart TD
-    A[Raw CSV Datasets] --> B[Data Profiling]
-    B --> C[Data Cleaning and Transformation]
-    C --> D[Interim Parquet Files]
-    D --> E[Data Model Creation]
-    E --> F[Data Mart Creation]
-    F --> G[Power BI Data Model]
-    G --> H[DAX Measures and Analysis]
-    H --> I[Interactive Dashboard]
-    I --> J[Business Insights]
+flowchart LR
+    A["Raw CSV<br/>Datasets"] --> B["Data<br/>Profiling"]
+    B --> C["Data Cleaning<br/>& Transformation"]
+    C --> D["Interim<br/>Parquet Files"]
+    D --> E["Data Model<br/>Creation"]
+    E --> F["Data Mart<br/>Creation"]
+    F --> G["Power BI<br/>Data Model"]
+    G --> H["DAX Measures<br/>& Analysis"]
+    H --> I["Interactive<br/>Dashboard"]
+    I --> J["Business<br/>Insights"]
 ```
 
 ## 📁 Data Sources
