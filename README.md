@@ -160,9 +160,10 @@ The Power BI report is organised into five pages:
 
   Geography & Device Analysis         Analyse performance by location and
                                       device
-
-  Details Table                       Inspect detailed records and
+                                      
+  Details Table                       Inspect Detailed records and
                                       supporting figures
+
   -----------------------------------------------------------------------
 
 ## 📸 Dashboard Preview
